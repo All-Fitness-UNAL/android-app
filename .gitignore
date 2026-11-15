@@ -13,3 +13,4 @@ captures/
 .env*
 .DS_Store
 Thumbs.db
+graphify-out/
